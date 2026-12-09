@@ -50,8 +50,8 @@ Link Branch   ======= https://azure.com
 SWAGGER       ======= N/A
 Fila          ======= N/A
 Integração    ======= N/A
-Library       ======= LIB-PROJETO-CONFIGURACAO-DES
-Variáveis     ======= _ENV.DB_MAX_SIZE ======= 32
+Library       ======= N/A
+Variáveis     ======= N/A
 
 4. Informações Banco de Dados (DML) - [instancia_db]
 
@@ -108,8 +108,8 @@ Link Branch   ======= https://gitlab.com
 SWAGGER       ======= N/A
 Fila          ======= N/A
 Integração    ======= N/A
-Library       ======= LIB-PROJETO-CONFIGURACAO-DES
-Variáveis     ======= _ENV.DB_MAX_SIZE ======= 32
+Library       ======= N/A
+Variáveis     ======= N/A
 
 4. Informações Banco de Dados (DML) - [instancia_db]
 
