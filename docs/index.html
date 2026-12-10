@@ -1,3 +1,4 @@
+html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -10,31 +11,120 @@
   <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/dark.css">
   
   <style>
-    /* Ajustes visuais para aproximar do tema escuro do Azure DevOps */
+    /* Paleta inspirada no tema escuro do Azure DevOps com alto contraste */
     :root {
       --base-background-color: #1e1e1e;
       --sidebar-background: #252526;
       --theme-color: #4ea1f3;
     }
+
     body {
       background-color: #1e1e1e;
       color: #d4d4d4;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
+
+    /* Menu Lateral */
     .sidebar {
       background-color: #252526;
       border-right: 1px solid #333333;
+      color: #cccccc;
+    }
+    .sidebar > h1 a {
+      color: #ffffff;
+      font-weight: 600;
     }
     .sidebar ul li a {
       color: #cccccc;
       font-size: 14px;
     }
+    .sidebar ul li a:hover {
+      color: #ffffff;
+      text-decoration: none;
+    }
     .sidebar ul li.active > a {
       color: #4ea1f3;
       font-weight: 600;
+      border-right: 2px solid #4ea1f3;
     }
+
+    /* Campo de Busca */
+    .search {
+      border-bottom: 1px solid #333333 !important;
+      margin-bottom: 15px !important;
+    }
+    .search input[type="search"] {
+      background-color: #3c3c3c;
+      border: 1px solid #454545;
+      border-radius: 4px;
+      color: #ffffff;
+    }
+    .search input[type="search"]::placeholder {
+      color: #9e9e9e;
+    }
+
+    /* Títulos e Destaques (Corrigindo o baixo contraste do dark.css) */
+    .markdown-section h1,
+    .markdown-section h2,
+    .markdown-section h3,
+    .markdown-section h4 {
+      color: #ffffff;
+      font-weight: 600;
+    }
+    .markdown-section h1 {
+      border-bottom: 1px solid #333333;
+      padding-bottom: 0.4em;
+    }
+    .markdown-section h2 {
+      border-bottom: 1px solid #2d2d2d;
+      padding-bottom: 0.3em;
+    }
+    .markdown-section strong {
+      color: #e8e8e8;
+    }
+    .markdown-section blockquote {
+      border-left: 4px solid #4ea1f3;
+      background-color: #252526;
+      color: #bdbdbd;
+      padding: 10px 16px;
+      border-radius: 0 4px 4px 0;
+    }
+
+    /* Tabelas adaptadas para o Modo Escuro (Remove o fundo branco padrão) */
+    .markdown-section table {
+      border-collapse: collapse;
+    }
+    .markdown-section th {
+      background-color: #2d2d30;
+      color: #ffffff;
+      border: 1px solid #3e3e42;
+    }
+    .markdown-section td {
+      border: 1px solid #3e3e42;
+      color: #d4d4d4;
+    }
+    .markdown-section tr {
+      background-color: #1e1e1e;
+      border-top: 1px solid #3e3e42;
+    }
+    .markdown-section tr:nth-child(2n) {
+      background-color: #252526;
+    }
+
+    /* Blocos e Trechos de Código */
     .markdown-section code {
       background-color: #2d2d2d;
       color: #ce9178;
+      border-radius: 3px;
+    }
+    .markdown-section pre {
+      background-color: #161616;
+      border: 1px solid #333333;
+      border-radius: 6px;
+    }
+    .markdown-section pre > code {
+      background-color: #161616;
+      color: #d4d4d4;
     }
   </style>
 </head>
@@ -56,6 +146,26 @@
         placeholder: 'Pesquisar na documentação...',
         noData: 'Nenhum resultado encontrado.',
         depth: 3
+      },
+
+      // Tradução do botão de copiar código
+      copyCode: {
+        buttonText: 'Copiar',
+        errorText: 'Erro ao copiar',
+        successText: 'Copiado!'
+      },
+
+      // Paginação no rodapé
+      pagination: {
+        previousText: 'Anterior',
+        nextText: 'Próximo',
+        crossChapter: true,
+        crossChapterText: true
+      },
+
+      // Alertas estilizados (NOTE, TIP, WARNING, ATTENTION)
+      'flexible-alerts': {
+        style: 'flat'
       }
     }
   </script>
@@ -63,9 +173,12 @@
   <!-- Core do Docsify -->
   <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
   
-  <!-- Plugins: Busca e Botão de Copiar Código -->
+  <!-- Plugins -->
   <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/search.min.js"></script>
   <script src="//cdn.jsdelivr.net/npm/docsify-copy-code/dist/docsify-copy-code.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify-pagination/dist/docsify-pagination.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/zoom-image.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify-plugin-flexible-alerts"></script>
 </body>
 </html>
-
+Use o código com cuidado.
