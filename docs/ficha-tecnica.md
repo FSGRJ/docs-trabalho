@@ -38,7 +38,7 @@ Desenvolvedor: Nome do Desenvolvedor
 ## 2. Template: Ficha Técnica — Azure DevOps
 
 <div class="platform-card azure-devops">
-  <h3><img src="https://cdn.simpleicons.org/azuredevops/0078D7" alt="" width="22" height="22"> Azure DevOps</h3>
+  <h3><img src="assets/azuredevops.svg" alt="" width="22" height="22"> Azure DevOps</h3>
   <p>Clique em Copiar no canto superior direito do bloco abaixo para transferir o modelo versionado no Azure Repos.</p>
 </div>
 
@@ -97,7 +97,7 @@ Permanecemos à disposição para esclarecimentos adicionais, suporte durante as
 ## 3. Template: Ficha Técnica — GitLab
 
 <div class="platform-card gitlab">
-  <h3><img src="https://cdn.simpleicons.org/gitlab/FC6D26" alt="" width="22" height="22"> GitLab</h3>
+  <h3><img src="assets/gitlab.svg" alt="" width="22" height="22"> GitLab</h3>
   <p>Clique em Copiar no canto superior direito do bloco abaixo para transferir o modelo versionado no GitLab.</p>
 </div>
 
