@@ -13,6 +13,7 @@ html
 
   <!-- Tema Escuro Nativo do Docsify -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/dark.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify-plugin-flexible-alerts/style.min.css">
   
   <style>
     /* Paleta inspirada no tema escuro do Azure DevOps com alto contraste */
@@ -129,6 +130,38 @@ html
     .markdown-section pre > code {
       background-color: #161616;
       color: #d4d4d4;
+    }
+
+    /* Fallback for flexible-alert cards in dark mode */
+    .markdown-section .alert {
+      border: 1px solid #3e3e42;
+      border-radius: 6px;
+      background: #252526;
+      color: #d4d4d4;
+    }
+    .markdown-section .alert-title {
+      color: #ffffff;
+    }
+    .markdown-section .alert p,
+    .markdown-section .alert strong,
+    .markdown-section .alert a {
+      color: #d4d4d4;
+    }
+    .markdown-section .alert strong {
+      font-weight: 700;
+    }
+    .markdown-section .alert.note {
+      border-left: 4px solid #4ea1f3;
+    }
+    .markdown-section .alert.tip {
+      border-left: 4px solid #56d364;
+    }
+    .markdown-section .alert.warning {
+      border-left: 4px solid #d29922;
+    }
+    .markdown-section .alert.attention,
+    .markdown-section .alert.important {
+      border-left: 4px solid #f85149;
     }
 
     .markdown-section a,
