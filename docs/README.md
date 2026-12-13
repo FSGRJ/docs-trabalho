@@ -41,6 +41,6 @@ Utilize o menu lateral à esquerda (ou os atalhos abaixo) para navegar pelos gui
 
 Mantido por **Fabiano Gonçalves (FSGRJ)** — Analista de Configurações e Especialista em DevOps, CI/CD, Cloud e Automação (RPA).
 
-* 🌐 [Voltar ao Portfólio Principal](https://github.io)
-* 🐙 [Perfil no GitHub](https://github.com)
+* 🌐 [Conhecer a documentação](https://fsgrj.github.io/docs-trabalho/#/)
+* 🐙 [Perfil no GitHub](https://github.com/FSGRJ)
 

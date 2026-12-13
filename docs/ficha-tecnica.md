@@ -33,12 +33,13 @@ Fila: N/A
 Integração: N/A
 Banco de dados: N/A
 Desenvolvedor: Nome do Desenvolvedor
-Use o código com cuidado.
-   ```
-2. Template: Ficha Técnica — Azure DevOps
+```
+
+## 2. Template: Ficha Técnica — Azure DevOps
 
 > [!TIP]
-Clique em Copiar no canto superior direito do bloco abaixo para transferir o modelo versionado no Azure Repos.
+> Clique em Copiar no canto superior direito do bloco abaixo para transferir o modelo versionado no Azure Repos.
+
 ```text
 1. Objetivo - Azure DevOps
 
@@ -89,12 +90,13 @@ Durante a implementação, foram incorporadas e mergeadas as seguintes branches:
 9. Encerramento
 
 Permanecemos à disposição para esclarecimentos adicionais, suporte durante as etapas de validação e acompanhamento da implantação.
-Use o código com cuidado.
 ```
-3. Template: Ficha Técnica — GitLab
+
+## 3. Template: Ficha Técnica — GitLab
 
 > [!TIP]
-Clique em Copiar no canto superior direito do bloco abaixo para transferir o modelo versionado no GitLab.
+> Clique em Copiar no canto superior direito do bloco abaixo para transferir o modelo versionado no GitLab.
+
 ```text
 1. Objetivo - GitLab
 
@@ -145,6 +147,8 @@ Durante a implementação, foram incorporadas e mergeadas as seguintes branches:
 9. Encerramento
 
 Permanecemos à disposição para esclarecimentos adicionais, suporte durante as etapas de validação e acompanhamento da implantação.
-Use o código com cuidado.
 ```
+
+---
+
 Governança de Configuração & Mudança • Padrão de Auditoria de Entrega (Azure DevOps / GitLab)

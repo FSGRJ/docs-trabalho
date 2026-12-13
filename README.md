@@ -2,7 +2,7 @@
 
 Repositório dedicado à centralização de **playbooks operacionais, checklists de governança, engenharia de configuração e boas práticas de entrega contínua (CI/CD)**.
 
-🔗 **Acesse o portal online:** **[https://fsgrj.github.io/docs-trabalho/#/](https://fsgrj.github.io/docs-trabalho/)**
+🔗 **Acesse o portal online:** **[https://fsgrj.github.io/docs-trabalho/](https://fsgrj.github.io/docs-trabalho/#/)**
 
 ---
 
