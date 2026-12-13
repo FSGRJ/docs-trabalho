@@ -134,34 +134,45 @@ html
 
     /* Fallback for flexible-alert cards in dark mode */
     .markdown-section .alert {
-      border: 1px solid #3e3e42;
-      border-radius: 6px;
-      background: #252526;
-      color: #d4d4d4;
+      border: 1px solid #d0d7de !important;
+      border-radius: 6px !important;
+      background: #f6f8fa !important;
+      color: #24292f !important;
     }
     .markdown-section .alert-title {
-      color: #ffffff;
+      color: #24292f !important;
     }
     .markdown-section .alert p,
     .markdown-section .alert strong,
     .markdown-section .alert a {
-      color: #d4d4d4;
+      color: #24292f !important;
     }
     .markdown-section .alert strong {
       font-weight: 700;
     }
     .markdown-section .alert.note {
-      border-left: 4px solid #4ea1f3;
+      border-left: 4px solid #0969da !important;
     }
     .markdown-section .alert.tip {
-      border-left: 4px solid #56d364;
+      border-left: 4px solid #1a7f37 !important;
     }
     .markdown-section .alert.warning {
-      border-left: 4px solid #d29922;
+      border-left: 4px solid #9a6700 !important;
     }
     .markdown-section .alert.attention,
     .markdown-section .alert.important {
-      border-left: 4px solid #f85149;
+      border-left: 4px solid #cf222e !important;
+    }
+    .markdown-section .alert .title,
+    .markdown-section .alert-title,
+    .markdown-section .alert > p:first-child {
+      color: #0969da !important;
+    }
+    .markdown-section .alert svg,
+    .markdown-section .alert svg * {
+      color: #0969da !important;
+      fill: currentColor !important;
+      stroke: currentColor !important;
     }
 
     .markdown-section a,
