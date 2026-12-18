@@ -13,6 +13,21 @@ Clique no link abaixo para dar inicio a criação de uma nova Release.
 
 Clique no botão [**Nova(a)**] no canto superior direito da tela.
 
+> [!IMPORTANT]
+> O campo **Número da Release** é gerado automático.
+> 
+> O campo **Estado da Release** vem preenchido como **Rascunho**
+>
+> O campo **Versão da Release** é obrigatório. Caso ainda não tenha a versão da **TAG do DevOps** é só informar dessa forma **v .x . x .x .x**
+>
+> No **Estado da Release** como **Rascunho** os campos **Data de início planejada (dd/MM/yyyy HH:mm:ss)** e **Data de término planejada (dd/MM/yyyy HH:mm:ss)**, não são obrigatórios.
+>
+> O campo **Atribuição a**, informe seu nome ou de quem pediu para criar a Release.
+>  
+> O campo **Item de configuração**, será informado um Item conforme a HU que estiver relacionada, são esses aqui: **SICCO-Centralizar Transações nos Canais CAIXA** ou **SIMTX-Novo Multicanal PMAC**.
+
+
+
 > [!TIP]
 > **Descrição:** Copiar o texto abaixo e colar no campo **Descrição** da release.
 > 
