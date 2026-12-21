@@ -52,3 +52,95 @@ Clique no botão [**Nova(a)**] no canto superior direito da tela.
 ```text
 RLSE00000000 - ES014 - PI4 Sprint 3/Sprint 4 - SIMTX-xxxxx-xxxxxx (Funcionalidades)
 ```
+
+---
+
+> [!IMPORTANT]
+> O campo **Número** é gerado automático.
+> 
+> O campo **Grupo de atribuição** preenchido como **SUDEB_Estruturantes de TI**
+>
+> O campo **Atribuição a** informar o nome da pessoa que irá criar a **Mudança [CHG]**
+>
+> O campo **Tipo** Selecionar **Tarefa Implantação/Equalização HMP**.
+>
+> O campo **Prioridade** Selecionar **4 - Baixa**.
+> 
+> O campo **Estado** Selecionar **Trabalho em andamento**.
+
+---
+
+> [!TIP]
+> **Descrição resumida:** Copiar o texto abaixo e colar no campo **Descrição resumida** da release.
+> 
+> Utilize o botão **Copiar** no canto superior direito do bloco abaixo para colar o registro padronizado diretamente no ticket.
+
+```text
+PLANO DE IMPLANTAÇÃO - CHG
+```
+
+> [!TIP]
+> **Descrição:** Copiar o texto abaixo e colar no campo **Descrição** da release.
+> 
+> Utilize o botão **Copiar** no canto superior direito do bloco abaixo para colar o registro padronizado diretamente no ticket.
+
+```text
+🎯 Identificação da Release e Ativos
+
+---------------------------------------------------------------
+⚠️ 2. Pré-requisitos e Dependências CRÍTICAS (ATENÇÃO)
+1. Vincular library SIMTX-xxxxx-xxxxxx-PRD
+1.1 Variáveis novas 
+
+Não se aplica
+
+
+Acessar Documento de Checklist SharePoint:
+🔗 Não se aplica
+
+---------------------------------------------
+Tarefa de Deploy na Mudança (CHG)
+---------------------------------------------
+🛠️ Roteiro de Execução (Passo a Passo)
+
+Repositório: SIMTX-xxxxx-xxxxxx
+
+
+Tag de Produção: prd/1.2.1.0
+🔗https://devops.caixa/projetos/Caixa/_git/SIMTX-xxxxx-xxxxxx?version=GTprd/1.2.1.0
+
+Pipeline de Build (CI):
+🔗https://devops.caixa/projetos/Caixa/_build/results?buildId=906771&view=results
+
+Release de Deploy (CD): SIMTX-xxxxx-xxxxxx > SIMTX-xxxxx-xxxxxx-1.2.1.0(1)
+🔗 https://devops.caixa/projetos/Caixa/_releaseProgress?_a=release-pipeline-progress&releaseId=571345
+
+
+🔄 Plano de Retorno (Rollback de Emergência)
+
+Ação 1 (Parar o Serviço): Realizar o **Redeploy** da release [ SIMTX-xxxxx-xxxxxx > SIMTX-xxxxx-xxxxxx-1.2.0.1(3) ].
+🔗https://devops.caixa/projetos/Caixa/_releaseProgress?_a=release-pipeline-progress&releaseId=566006
+
+Artifacts: refs/tags/prd/1.2.0.1
+
+
+
+-------------------------------------------------------
+Tarefa de Swagger na Mudança (CHG)
+-------------------------------------------------------
+Não se aplica
+
+
+-----------------------------------------------------------------------
+Tarefa de Banco de Dados  (DML) na Mudança (CHG)
+-----------------------------------------------------------------------
+🛠️ Roteiro de Execução (Passo a Passo)
+
+Executar o script de carga inicial - História [  ].
+ 🔗 Não se aplica
+ 
+🔄 Plano de Retorno (Rollback de Emergência)
+
+Executar o script de Rollback para remover os dados inseridos pela História [ ].
+🔗 Não se aplica
+```
