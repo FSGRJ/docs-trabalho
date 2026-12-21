@@ -20,13 +20,17 @@ Antes de consolidar a documentação na **História de Usuário**, execute a rot
 > [!WARNING]
 > **Regra de Banco de Dados:** Entregas que contenham alterações DML não devem seguir sem os links diretos dos scripts de **Execução** e **Rollback** validados na branch de desenvolvimento.
 
+> [!TIP]
+> Os endereços e identificadores nos modelos são exemplos. Substitua-os pelos links reais da branch, do commit, do pull request e dos artefatos autorizados para o público do registro. Teste o acesso aos links antes de anexar a ficha.
+
 ### Padrão de Entrada Esperado (Task DEV)
 
 ```text
 Repositório: projeto-servico-core
 Branch: feature/STRY0000000-nome-funcionalidade
-Commit: N/A
-Pull Request: N/A
+Link da branch: URL direta da branch
+Commit: URL do commit ou N/A
+Pull Request: URL do pull request ou N/A
 System Properties: N/A
 SWAGGER: N/A
 Fila: N/A
@@ -52,7 +56,9 @@ Informamos a conclusão e disponibilização da codificação referente ao item 
 
 Repositório   ======= projeto-servico-core
 Branch DEV    ======= feature/STRY0000000-nome-funcionalidade
-Link Branch   ======= https://dev.azure.com/organizacao/projeto/_git/projeto-servico-core?version=GBfeature/STRY0000000-nome-funcionalidade
+Link Branch   ======= URL direta da branch no Azure Repos
+Commit        ======= URL do commit ou N/A
+Pull Request  ======= URL do pull request ou N/A
 
 3. Informações Complementares System Properties (Library)
 
@@ -79,9 +85,8 @@ Desenvolvedor ======= Nome do Desenvolvedor
 7. Observações
 
 Durante a implementação, foram incorporadas e mergeadas as seguintes branches:
-  • feature/implementacoes-base
-  • feature/00000000-servico-integracao-core
-  • feature/00000000-consulta-status-transacao
+  • <branch incorporada>
+  • <branch incorporada>
 
 8. Status da Entrega
 
@@ -111,7 +116,9 @@ Informamos a conclusão e disponibilização da codificação referente ao item 
 
 Repositório   ======= GRUPO/projeto-servico-core
 Branch DEV    ======= feature/STRY0000000-nome-funcionalidade
-Link Branch   ======= https://gitlab.com/grupo/projeto-servico-core/-/tree/feature/STRY0000000-nome-funcionalidade
+Link Branch   ======= URL direta da branch no GitLab
+Commit        ======= URL do commit ou N/A
+Merge Request ======= URL do merge request ou N/A
 
 3. Informações Complementares System Properties (Library)
 
@@ -138,9 +145,8 @@ Desenvolvedor ======= Nome do Desenvolvedor
 7. Observações
 
 Durante a implementação, foram incorporadas e mergeadas as seguintes branches:
-  • feature/implementacoes-base
-  • feature/00000000-servico-integracao-core
-  • feature/00000000-consulta-status-transacao
+  • <branch incorporada>
+  • <branch incorporada>
 
 8. Status da Entrega
 
