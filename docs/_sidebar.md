@@ -2,6 +2,7 @@
 
 * **Processos & Fluxos**
   * [🔄 Fluxo de GCM e Releases](tarefa-gcm.md)
+  * [🚀 Criação de Release e Plano de Implantação](criacao-release.md)
 
 * **Padrões & Auditoria**
   * [📋 Padrão de Ficha Técnica](ficha-tecnica.md)

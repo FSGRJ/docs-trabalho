@@ -2,7 +2,7 @@
 
 Repositório dedicado à centralização de **playbooks operacionais, checklists de governança, engenharia de configuração e boas práticas de entrega contínua (CI/CD)**.
 
-🔗 **Acesse o portal online:** **[https://fsgrj.github.io/docs-trabalho/](https://fsgrj.github.io/docs-trabalho/#/)**
+🔗 **Acesse o portal online:** [Documentação técnica](https://fsgrj.github.io/docs-trabalho/)
 
 ---
 
@@ -27,8 +27,10 @@ docs-trabalho/
     ├── _sidebar.md            # Estrutura hierárquica do menu lateral
     ├── README.md              # Página inicial da documentação online
     ├── tarefa-gcm.md          # Playbook de Gerenciamento de Configuração e Mudança
+    ├── criacao-release.md     # Orientações para releases e planos de implantação
     ├── ficha-tecnica.md       # Padrão de auditoria e templates (Azure DevOps / GitLab)
-    └── marcadores.md          # Taxonomia de tags e rastreabilidade de histórias
+    ├── marcadores.md          # Taxonomia de tags e rastreabilidade de histórias
+    └── assets/                # Ícones usados nos guias
 ```
 
 ### Principais Recursos Ativados
@@ -44,21 +46,20 @@ docs-trabalho/
 2. Adicione o link correspondente no menu lateral editando o arquivo `docs/_sidebar.md`.
 3. Faça o **commit** e **push** na branch `main` — o GitHub Pages atualizará o site automaticamente em instantes.
 
+## 📖 Acesso rápido
+
+- [Visão geral da documentação](docs/README.md)
+- [Fluxo de GCM](docs/tarefa-gcm.md)
+- [Criação de release e plano de implantação](docs/criacao-release.md)
+- [Ficha técnica](docs/ficha-tecnica.md)
+- [Marcadores e tags](docs/marcadores.md)
+
 ---
 
 ## 👨‍💻 Autor
 
 Criado e atualizado por **Fabiano Gonçalves (FSGRJ)** — Analista de Configurações | DevOps & CI/CD.
 
-* 🌐 **Portfólio:** [fsgrj.github.io/docs-trabalho](https://fsgrj.github.io/docs-trabalho/#/)
+* 🌐 **Portfólio:** [fsgrj.github.io/docs-trabalho](https://fsgrj.github.io/docs-trabalho/)
 * 💻 **Código-fonte:** [github.com/FSGRJ/docs-trabalho](https://github.com/FSGRJ/docs-trabalho)
 * 🐙 **Perfil GitHub:** [@FSGRJ](https://github.com/FSGRJ)
-
-
-<div style="background-color: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: system-ui, -apple-system, sans-serif; color: #c9d1d9;">
-
-  <p style="margin: 12px 0 16px 0; font-size: 0.95rem; line-height: 1.5; color: #8b949e;">
-    Portal interativo de documentação operacional com foco em Gestão de Configuração e Mudança (GCM), templates de Ficha Técnica (Azure DevOps &amp; GitLab) e taxonomia de rastreabilidade ágil.
-  </p>
-
-</div>
