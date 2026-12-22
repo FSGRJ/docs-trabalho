@@ -23,7 +23,6 @@ Utilize o menu lateral à esquerda (ou os atalhos abaixo) para navegar pelos gui
 | Módulo | Descrição | Foco Principal |
 | :--- | :--- | :--- |
 | **[Fluxo de GCM e Releases](tarefa-gcm.md)** | Regras de sincronização de status e auditoria pré-deploy. | Governança & Gestão de Mudanças |
-| **[Criação de Release e Plano de Implantação](criacao-release.md)** | Orientações e modelo para registrar uma release e preparar sua implantação. | Gestão de Mudanças |
 | **[Padrão de Ficha Técnica](ficha-tecnica.md)** | Estrutura de inventário de componentes, scripts e dependências. | Engenharia de Configuração |
 | **[Gestão de Marcadores e Tags](marcadores.md)** | Taxonomia para versionamento e rastreio de histórias e pacotes. | CI/CD & Organização |
 
@@ -42,6 +41,5 @@ Utilize o menu lateral à esquerda (ou os atalhos abaixo) para navegar pelos gui
 
 Mantido por **Fabiano Gonçalves (FSGRJ)** — Analista de Configurações e Especialista em DevOps, CI/CD, Cloud e Automação (RPA).
 
-* 🌐 [Conhecer a documentação](https://fsgrj.github.io/docs-trabalho/)
+* 🌐 [Conhecer a documentação](https://fsgrj.github.io/DocumentacaoTrabalho/#/)
 * 🐙 [Perfil no GitHub](https://github.com/FSGRJ)
-
