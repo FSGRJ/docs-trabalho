@@ -57,8 +57,6 @@ Informamos a conclusão e disponibilização da codificação referente ao item 
 Repositório   ======= projeto-servico-core
 Branch DEV    ======= feature/STRY0000000-nome-funcionalidade
 Link Branch   ======= URL direta da branch no Azure Repos
-Commit        ======= URL do commit ou N/A
-Pull Request  ======= URL do pull request ou N/A
 
 3. Informações Complementares System Properties (Library)
 
@@ -117,8 +115,6 @@ Informamos a conclusão e disponibilização da codificação referente ao item 
 Repositório   ======= GRUPO/projeto-servico-core
 Branch DEV    ======= feature/STRY0000000-nome-funcionalidade
 Link Branch   ======= URL direta da branch no GitLab
-Commit        ======= URL do commit ou N/A
-Merge Request ======= URL do merge request ou N/A
 
 3. Informações Complementares System Properties (Library)
 
