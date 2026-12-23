@@ -396,12 +396,32 @@ html
       font-size: 13px;
     }
     .pagination-item a {
+      display: block;
+      box-sizing: border-box;
+      min-height: 0;
+      height: auto;
       padding: 17px 19px;
       border: 1px solid var(--border);
       border-radius: 12px;
       background: rgba(17, 29, 48, 0.75);
       color: var(--text);
+      line-height: 1.45;
+      text-decoration: none;
       transition: border-color 160ms ease, transform 160ms ease;
+    }
+    .pagination-item h1,
+    .pagination-item h2,
+    .pagination-item h3,
+    .pagination-item h4 {
+      margin: 5px 0 0 !important;
+      padding: 0 !important;
+      border: 0 !important;
+      font-family: inherit !important;
+      font-size: 15px !important;
+      font-weight: 600 !important;
+      letter-spacing: -0.01em !important;
+      line-height: 1.45 !important;
+      text-transform: none !important;
     }
     .pagination-item a:hover {
       transform: translateY(-2px);
@@ -435,6 +455,17 @@ html
       }
       .app-nav {
         padding: 18px 24px 0;
+      }
+      .pagination-container {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+        min-height: 0;
+      }
+      .pagination-item {
+        position: static;
+        width: 100%;
+        text-align: left;
       }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -479,7 +510,7 @@ html
         previousText: 'Anterior',
         nextText: 'Próximo',
         crossChapter: true,
-        crossChapterText: true
+        crossChapterText: false
       },
 
       // Alertas estilizados (NOTE, TIP, WARNING, ATTENTION)
