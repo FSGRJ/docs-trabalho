@@ -22,7 +22,7 @@ A documentação utiliza **Docsify** hospedado gratuitamente via **GitHub Pages*
 docs-trabalho/
 ├── README.md                  # Apresentação do repositório (este arquivo)
 └── docs/                      # Diretório servido pelo GitHub Pages
-    ├── index.html             # Configuração do Docsify, tema escuro e plugins
+    ├── index.html             # Configuração do Docsify, identidade visual e plugins
     ├── .nojekyll              # Libera a leitura de arquivos iniciados com "_"
     ├── _sidebar.md            # Estrutura hierárquica do menu lateral
     ├── README.md              # Página inicial da documentação online
@@ -34,7 +34,7 @@ docs-trabalho/
 ```
 
 ### Principais Recursos Ativados
-* **Tema Escuro Customizado:** Paleta inspirada em ambientes de desenvolvimento e Azure DevOps.
+* **Interface responsiva:** Tema escuro refinado, navegação mais clara e componentes legíveis em telas pequenas.
 * **Busca Instantânea:** Indexação automática de títulos e conteúdos em português.
 * **Cópia Rápida (Copy-to-Clipboard):** Botão integrado nos blocos de código para agilizar o preenchimento de tickets e anotações de trabalho.
 

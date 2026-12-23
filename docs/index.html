@@ -17,196 +17,366 @@ html
 }(window.location))
 </script>
   
-  <title>Base de Conhecimento | FSGRJ</title>
+  <title>Playbooks Técnicos | FSGRJ</title>
   <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
   <meta name="description" content="Documentação técnica sobre gerenciamento de configuração, mudanças, auditoria de entregas e práticas DevOps.">
-  <meta name="theme-color" content="#1e1e1e">
+  <meta name="theme-color" content="#0b1120">
   <link rel="canonical" href="https://fsgrj.github.io/docs-trabalho/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231e1e1e'/%3E%3Cpath d='M14 18h36v8H14zm0 12h28v8H14zm0 12h36v8H14z' fill='%234ea1f3'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230b1120'/%3E%3Cpath d='M18 15h28v8H26v8h18v8H26v10h-8z' fill='%237de2c3'/%3E%3C/svg%3E">
 
-  <!-- Tema Escuro Nativo do Docsify -->
+  <!-- Tema escuro do Docsify, refinado abaixo para a identidade do portal -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/dark.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify-plugin-flexible-alerts/style.min.css">
   
   <style>
-    /* Paleta inspirada no tema escuro do Azure DevOps com alto contraste */
     :root {
-      --base-background-color: #1e1e1e;
-      --sidebar-background: #252526;
-      --theme-color: #4ea1f3;
+      color-scheme: dark;
+      --base-background-color: #0b1120;
+      --sidebar-background: #0e1728;
+      --theme-color: #7de2c3;
+      --surface: #111d30;
+      --border: #25334a;
+      --text: #e5edf7;
+      --muted: #a0aec0;
+      --subtle: #73839a;
+      --accent: #7de2c3;
+      --accent-strong: #a3f1d9;
     }
 
     body {
-      background-color: #1e1e1e;
-      color: #d4d4d4;
+      min-width: 320px;
+      background:
+        radial-gradient(ellipse at 78% 0%, rgba(39, 103, 115, 0.15), transparent 36rem),
+        var(--base-background-color);
+      color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
     }
 
-    /* Menu Lateral */
     .sidebar {
-      background-color: #252526;
-      border-right: 1px solid #333333;
-      color: #cccccc;
+      width: 286px;
+      padding: 26px 18px 30px;
+      background: linear-gradient(180deg, #101a2b 0%, #0d1626 100%);
+      border-right: 1px solid var(--border);
+      color: var(--text);
+      box-shadow: 16px 0 50px rgba(0, 0, 0, 0.12);
+    }
+    .sidebar > h1 {
+      margin: 0 0 28px;
+      padding: 0 10px;
+      font-size: 16px;
+      letter-spacing: -0.02em;
     }
     .sidebar > h1 a {
-      color: #ffffff;
-      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      color: #f4f8fc;
+      font-weight: 700;
+    }
+    .sidebar > h1 a::before {
+      display: grid;
+      width: 34px;
+      height: 34px;
+      flex: 0 0 34px;
+      place-items: center;
+      border: 1px solid rgba(125, 226, 195, 0.28);
+      border-radius: 11px;
+      background: linear-gradient(145deg, rgba(125, 226, 195, 0.18), rgba(125, 226, 195, 0.05));
+      color: var(--accent);
+      content: "F";
+      font-size: 17px;
+      font-weight: 800;
+    }
+    .sidebar ul {
+      margin: 0;
+    }
+    .sidebar ul li {
+      margin: 3px 0;
     }
     .sidebar ul li a {
-      color: #cccccc;
-      font-size: 14px;
+      display: block;
+      padding: 8px 10px;
+      border: 1px solid transparent;
+      border-radius: 9px;
+      color: #aebbd0;
+      font-size: 13px;
+      line-height: 1.5;
+      transition: color 160ms ease, background 160ms ease, border-color 160ms ease;
     }
     .sidebar ul li a:hover {
-      color: #ffffff;
+      background: rgba(255, 255, 255, 0.045);
+      color: #f4f8fc;
       text-decoration: none;
     }
     .sidebar ul li.active > a {
-      color: #4ea1f3;
-      font-weight: 600;
-      border-right: 2px solid #4ea1f3;
+      border-color: rgba(125, 226, 195, 0.14);
+      background: rgba(125, 226, 195, 0.085);
+      color: var(--accent-strong);
+      font-weight: 650;
+    }
+    .sidebar-nav > ul > li > p > strong,
+    .sidebar-nav > ul > li > strong {
+      display: block;
+      margin: 22px 10px 8px;
+      color: #718199;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
     }
 
-    /* Campo de Busca */
     .search {
-      border-bottom: 1px solid #333333 !important;
-      margin-bottom: 15px !important;
+      margin: 0 0 24px !important;
+      padding: 0 5px 19px !important;
+      border-bottom: 1px solid var(--border) !important;
     }
     .search input[type="search"] {
-      background-color: #3c3c3c;
-      border: 1px solid #454545;
-      border-radius: 4px;
-      color: #ffffff;
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #2b3a51;
+      border-radius: 10px;
+      outline: none;
+      background: #0a1322;
+      color: #f4f8fc;
+      font-size: 13px;
+      transition: border-color 160ms ease, box-shadow 160ms ease;
+    }
+    .search input[type="search"]:focus {
+      border-color: rgba(125, 226, 195, 0.7);
+      box-shadow: 0 0 0 3px rgba(125, 226, 195, 0.12);
     }
     .search input[type="search"]::placeholder {
-      color: #9e9e9e;
+      color: #8190a5;
+    }
+    .search .results-panel {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #101a2b;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.34);
+    }
+    .search .results-panel .matching-post {
+      border-bottom-color: var(--border);
+    }
+    .search .results-panel a {
+      color: var(--text);
     }
 
-    /* Títulos e Destaques (Corrigindo o baixo contraste do dark.css) */
+    .content {
+      left: 286px;
+    }
+    .markdown-section {
+      max-width: 940px;
+      padding: 66px 52px 104px;
+      color: var(--text);
+      font-size: 15px;
+      line-height: 1.8;
+    }
     .markdown-section h1,
     .markdown-section h2,
     .markdown-section h3,
     .markdown-section h4 {
-      color: #ffffff;
-      font-weight: 600;
+      color: #f2f6fb;
+      font-weight: 650;
+      letter-spacing: -0.035em;
     }
     .markdown-section h1 {
-      border-bottom: 1px solid #333333;
-      padding-bottom: 0.4em;
+      margin: 0 0 18px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+      font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+      font-size: clamp(38px, 5vw, 54px);
+      font-weight: 600;
+      line-height: 1.12;
     }
     .markdown-section h2 {
-      border-bottom: 1px solid #2d2d2d;
-      padding-bottom: 0.3em;
+      margin-top: 2.8em;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      font-size: 25px;
+      line-height: 1.3;
+    }
+    .markdown-section h3 {
+      margin-top: 1.8em;
+      font-size: 19px;
     }
     .markdown-section strong {
-      color: #e8e8e8;
+      color: #f0f5fb;
+      font-weight: 650;
+    }
+    .markdown-section > p:first-of-type {
+      max-width: 760px;
+      color: #b6c3d5;
+      font-size: 17px;
+      line-height: 1.75;
+    }
+    .markdown-section p,
+    .markdown-section li {
+      color: #b8c5d7;
+    }
+    .markdown-section li + li {
+      margin-top: 5px;
+    }
+    .markdown-section input[type="checkbox"] {
+      accent-color: var(--accent);
+    }
+    .markdown-section hr {
+      margin: 42px 0;
+      border: 0;
+      border-top: 1px solid var(--border);
+    }
+    .markdown-section a {
+      color: var(--accent-strong);
+      text-decoration-color: rgba(125, 226, 195, 0.35);
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
+    }
+    .markdown-section a:hover {
+      color: #c0f7e7;
+      text-decoration-color: currentColor;
     }
     .markdown-section blockquote {
-      border-left: 4px solid #4ea1f3;
-      background-color: #252526;
-      color: #bdbdbd;
-      padding: 10px 16px;
-      border-radius: 0 4px 4px 0;
+      margin: 24px 0;
+      padding: 17px 21px;
+      border: 1px solid rgba(125, 226, 195, 0.16);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 12px 12px 0;
+      background: linear-gradient(100deg, rgba(125, 226, 195, 0.075), rgba(125, 226, 195, 0.018));
+      color: #c1cddd;
+    }
+    .markdown-section blockquote p {
+      margin: 0.2em 0;
+      color: inherit;
     }
 
-    /* Tabelas adaptadas para o Modo Escuro (Remove o fundo branco padrão) */
     .markdown-section table {
-      border-collapse: collapse;
+      display: block;
+      width: 100%;
+      overflow-x: auto;
+      border-collapse: separate;
+      border-spacing: 0;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: rgba(17, 29, 48, 0.52);
+      scrollbar-color: #40516b transparent;
     }
     .markdown-section th {
-      background-color: #2d2d30;
-      color: #ffffff;
-      border: 1px solid #3e3e42;
+      background: #18263b;
+      color: #e8eff7;
+      border: 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+      letter-spacing: 0.045em;
+      text-align: left;
+      text-transform: uppercase;
     }
     .markdown-section td {
-      border: 1px solid #3e3e42;
-      color: #d4d4d4;
+      border: 0;
+      border-bottom: 1px solid rgba(37, 51, 74, 0.72);
+      color: #bac7d8;
+      vertical-align: top;
     }
     .markdown-section tr {
-      background-color: #1e1e1e;
-      border-top: 1px solid #3e3e42;
+      background: transparent;
     }
     .markdown-section tr:nth-child(2n) {
-      background-color: #252526;
+      background: rgba(255, 255, 255, 0.018);
+    }
+    .markdown-section tbody tr:last-child td {
+      border-bottom: 0;
     }
 
-    /* Blocos e Trechos de Código */
     .markdown-section code {
-      background-color: #2d2d2d;
-      color: #ce9178;
-      border-radius: 3px;
+      padding: 0.18em 0.42em;
+      border: 1px solid rgba(125, 226, 195, 0.12);
+      border-radius: 6px;
+      background: rgba(125, 226, 195, 0.075);
+      color: #a8eed9;
+      font-size: 0.88em;
     }
     .markdown-section pre {
-      background-color: #161616;
-      border: 1px solid #333333;
-      border-radius: 6px;
+      margin: 22px 0;
+      padding: 21px 23px;
+      overflow-x: auto;
+      border: 1px solid #26374f;
+      border-radius: 13px;
+      background: #080f1b;
+      box-shadow: 0 14px 38px rgba(0, 0, 0, 0.15);
     }
     .markdown-section pre > code {
-      background-color: #161616;
-      color: #d4d4d4;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: #d5dfec;
+      font-size: 13px;
+      line-height: 1.75;
+    }
+    .docsify-copy-code-button {
+      border: 1px solid #34455e !important;
+      border-radius: 7px !important;
+      background: #17243a !important;
+      color: #c7d3e2 !important;
     }
 
-    /* Fallback for flexible-alert cards in dark mode */
     .markdown-section .alert {
-      border: 1px solid #d0d7de !important;
-      border-radius: 6px !important;
-      background: #f6f8fa !important;
-      color: #24292f !important;
-    }
-    .markdown-section .alert-title {
-      color: #24292f !important;
+      margin: 22px 0;
+      padding: 15px 18px;
+      border: 1px solid #34455e !important;
+      border-left: 3px solid #74b7ff !important;
+      border-radius: 0 11px 11px 0 !important;
+      background: #111e31 !important;
+      color: #c8d4e4 !important;
     }
     .markdown-section .alert p,
     .markdown-section .alert strong,
-    .markdown-section .alert a {
-      color: #24292f !important;
+    .markdown-section .alert a,
+    .markdown-section .alert-title,
+    .markdown-section .alert .title {
+      color: #e5edf7 !important;
     }
     .markdown-section .alert strong {
       font-weight: 700;
     }
     .markdown-section .alert.note {
-      border-left: 4px solid #0969da !important;
+      border-left-color: #74b7ff !important;
     }
     .markdown-section .alert.tip {
-      border-left: 4px solid #1a7f37 !important;
+      border-left-color: var(--accent) !important;
     }
     .markdown-section .alert.warning {
-      border-left: 4px solid #9a6700 !important;
+      border-left-color: #f2bd68 !important;
     }
     .markdown-section .alert.attention,
     .markdown-section .alert.important {
-      border-left: 4px solid #cf222e !important;
-    }
-    .markdown-section .alert .title,
-    .markdown-section .alert-title,
-    .markdown-section .alert > p:first-child {
-      color: #0969da !important;
+      border-left-color: #ff8c91 !important;
     }
     .markdown-section .alert svg,
     .markdown-section .alert svg * {
-      color: #0969da !important;
+      color: var(--accent) !important;
       fill: currentColor !important;
       stroke: currentColor !important;
     }
 
     .markdown-section .platform-card {
       margin: 1.5em 0 1em;
-      padding: 1em 1.25em;
-      border: 1px solid #d0d7de;
-      border-left: 4px solid #0078d7;
-      border-radius: 6px;
-      background: #f6f8fa;
-      color: #24292f;
+      padding: 18px 21px;
+      border: 1px solid var(--border);
+      border-left: 3px solid #69b7ff;
+      border-radius: 0 12px 12px 0;
+      background: var(--surface);
+      color: var(--text);
     }
     .markdown-section .platform-card.gitlab {
-      border-left-color: #fc6d26;
+      border-left-color: #ff9a62;
     }
     .markdown-section .platform-card h3 {
       display: flex;
       align-items: center;
       gap: 0.6em;
       margin: 0 0 0.5em;
-      color: #24292f;
+      color: #f2f6fb;
       font-size: 1.1em;
     }
     .markdown-section .platform-card h3 img {
@@ -215,17 +385,65 @@ html
     }
     .markdown-section .platform-card p {
       margin: 0;
-      color: #24292f;
+      color: var(--muted);
     }
 
-    .markdown-section a,
-    .sidebar ul li a {
-      overflow-wrap: anywhere;
+    .app-nav {
+      padding: 24px 38px 0;
+    }
+    .app-nav a {
+      color: #aebbd0;
+      font-size: 13px;
+    }
+    .pagination-item a {
+      padding: 17px 19px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: rgba(17, 29, 48, 0.75);
+      color: var(--text);
+      transition: border-color 160ms ease, transform 160ms ease;
+    }
+    .pagination-item a:hover {
+      transform: translateY(-2px);
+      border-color: rgba(125, 226, 195, 0.45);
+      color: var(--accent-strong);
+    }
+    .pagination-item a strong {
+      color: var(--subtle);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
     }
 
     :focus-visible {
-      outline: 2px solid #4ea1f3;
+      outline: 2px solid var(--accent);
       outline-offset: 3px;
+    }
+    @media (max-width: 768px) {
+      .sidebar {
+        padding: 20px 16px;
+      }
+      .content {
+        left: 0;
+      }
+      .markdown-section {
+        max-width: 100%;
+        padding: 36px 24px 76px;
+      }
+      .markdown-section h1 {
+        font-size: clamp(36px, 10vw, 48px);
+      }
+      .app-nav {
+        padding: 18px 24px 0;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
     }
   </style>
 </head>
@@ -234,7 +452,7 @@ html
 
   <script>
     window.$docsify = {
-      name: 'Documentação Técnica',
+      name: 'FSGRJ · Playbooks',
       repo: 'https://github.com/FSGRJ/docs-trabalho',
       loadSidebar: true,
       subMaxLevel: 2,
