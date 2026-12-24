@@ -1,4 +1,4 @@
-# Playbook: Gerenciamento de Configuração e Mudança (GCM)
+# Gerenciamento de Configuração e Mudança (GCM)
 
 > [!NOTE]
 > **Contexto do Processo:** `[GCM] - Validação de Artefatos e Liberação de Release para Produção (PRD)`  
