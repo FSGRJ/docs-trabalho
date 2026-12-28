@@ -92,9 +92,39 @@ Script de rollback: <link direto na revisão aprovada ou N/A>
 > [!IMPORTANT]
 > Quando houver alteração de banco de dados, não avance sem validar os links dos scripts de execução e rollback e confirmar que correspondem à mesma entrega. Para atividades não aplicáveis, registre **N/A**; não deixe links ou identificadores de exemplo no plano final.
 
+
+## 3. Preparar a tarefa de Aceite
+
+Crie ou atualize a tarefa de mudança vinculada à release e preencha os campos obrigatórios de acordo com o processo da organização. Confirme o grupo responsável, a pessoa designada, o tipo, a prioridade e o estado antes de salvar; esses valores dependem da instância.
+
+Preencha os campos conforme o processo local:
+
+| Campo | Orientação |
+| :--- | :--- |
+| **Número** | Gerado automaticamente pelo sistema. |
+| **Grupo de atribuição** | Informe o grupo da pessoa responsável pela história. |
+| **Atribuição a** | Informe a pessoa responsável pela história. |
+| **Tipo** | Selecione a opção **Aceite do Negócio**. |
+| **Prioridade** | Selecione a opção **4 - Baixa**. |
+| **Estado** | Selecione a opção **Aberto** |
+| **Primário** | Traz número da Release automaticamente pelo sistema. |
+
+Use uma descrição resumida que esta abaixo:
+
+```text
+Aceite - Validar entrega do Item de Backlog
+```
+
+### Modelo de descrição de aceite
+
+```text
+Funcionalidades:
+<ID-DA-HISTORIA> - <descrição resumida>
+```
+
 ---
 
-## 3. Revisão antes do envio
+## 4. Revisão antes do envio
 
 - [ ] A release está vinculada às histórias e ao item de configuração corretos.
 - [ ] Versão e tag correspondem à entrega que será implantada.
