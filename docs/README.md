@@ -1,5 +1,5 @@
 <!-- FERIAS-START -->
-🏖️ **Início das férias Fabiano Gonçalves:** 04/01/2027 — Calculando dias...
+🏖️ **Início das férias Fabiano Gonçalves 04/01/2027** - Faltam **5 dias**
 <!-- FERIAS-END -->
 
 # 📚 Base de Conhecimento & Playbooks Técnicos
