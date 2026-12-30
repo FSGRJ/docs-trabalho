@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-banner.png" alt="Playbooks Técnicos | FSGRJ" data-no-zoom style="border-radius: 10px; width: 100%; max-width: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);" />
+  <img src="docs/assets/header-banner.png" alt="Playbooks Técnicos | FSGRJ" data-no-zoom style="border-radius: 10px; width: 100%; max-width: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);" />
 </p>
 
 <!-- FERIAS-START -->
