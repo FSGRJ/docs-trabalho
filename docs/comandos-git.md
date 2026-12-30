@@ -1,6 +1,6 @@
 # Guia de Referência Git
 
-Resumo estruturado e reescrito em Markdown para consulta rápida no repositório, baseado no portal [Comandos Git](https://github.io "Comandos Git").
+Resumo estruturado e reescrito em Markdown para consulta rápida no repositório, baseado no portal [Comandos Git](https://comandosgit.github.io/ "Comandos Git").
 
 > [!NOTE]
 > Todos os exemplos abaixo assumem que o Git já está instalado no sistema e executado via terminal (Git Bash, PowerShell, Terminal macOS ou Linux).
@@ -21,8 +21,9 @@ Resumo estruturado e reescrito em Markdown para consulta rápida no repositório
 * **Novo repositório ou cópia:** Inicia o controle local ou baixa um projeto remoto.
   ```bash
   git init
-  git clone https://github.com
+  git clone https://github.com/usuario/repositorio.git
   ```
+  Substitua `usuario/repositorio` pelo caminho real do projeto.
 * **Manual rápido:** Abre a documentação interna de qualquer instrução.
   ```bash
   git help commit
@@ -116,4 +117,4 @@ O guia original cobre ainda 29 comandos avançados distribuídos nestas frentes:
 
 **Conteúdo completo:** [Comandos Git](https://comandosgit.github.io/)  - **Aprenda Git do básico ao avançado**
 
-*Referência completa disponível na página oficial do projeto [Comandos Git](https://github.io "Comandos Git").*
+*Referência completa disponível na página oficial do projeto [Comandos Git](https://comandosgit.github.io/ "Comandos Git").*

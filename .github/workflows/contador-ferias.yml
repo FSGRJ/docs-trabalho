@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: contador-ferias-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   atualizar-readme:
     runs-on: ubuntu-latest
@@ -20,12 +24,12 @@ jobs:
       - name: Calcular dias e atualizar arquivos README
         run: |
           python3 - << 'EOF'
-          from datetime import datetime, timezone, timedelta
+          from datetime import datetime
+          from pathlib import Path
           import re
-          import os
+          from zoneinfo import ZoneInfo
 
-          tz_br = timezone(timedelta(hours=-3))
-          hoje = datetime.now(tz_br).date()
+          hoje = datetime.now(ZoneInfo("America/Sao_Paulo")).date()
 
           inicio_ferias = datetime(2027, 1, 4).date()
           retorno_ferias = datetime(2027, 2, 3).date()
@@ -56,27 +60,35 @@ jobs:
                   f'</div>'
               )
 
-          arquivos = ["README.md", "docs/README.md"]
+          arquivos = (Path("README.md"), Path("docs/README.md"))
+          marcador_inicio = "<!-- FERIAS-START -->"
+          marcador_fim = "<!-- FERIAS-END -->"
+          padrao = re.compile(
+              re.escape(marcador_inicio) + r".*?" + re.escape(marcador_fim),
+              flags=re.DOTALL,
+          )
 
           for caminho in arquivos:
-              if os.path.exists(caminho):
-                  with open(caminho, "r", encoding="utf-8") as f:
-                      conteudo = f.read()
+              conteudo = caminho.read_text(encoding="utf-8")
+              if conteudo.count(marcador_inicio) != 1 or conteudo.count(marcador_fim) != 1:
+                  raise ValueError(f"Marcadores de férias ausentes ou duplicados em {caminho}")
 
-                  novo_conteudo = re.sub(
-                      r"<!-- FERIAS-START -->.*?<!-- FERIAS-END -->",
-                      f"<!-- FERIAS-START -->\n{texto}\n<!-- FERIAS-END -->",
-                      conteudo,
-                      flags=re.DOTALL
-                  )
-
-                  with open(caminho, "w", encoding="utf-8") as f:
-                      f.write(novo_conteudo)
+              novo_conteudo, substituicoes = padrao.subn(
+                  f"{marcador_inicio}\n{texto}\n{marcador_fim}",
+                  conteudo,
+                  count=1,
+              )
+              if substituicoes != 1:
+                  raise ValueError(f"Marcadores de férias inválidos em {caminho}")
+              caminho.write_text(novo_conteudo, encoding="utf-8")
           EOF
 
       - name: Salvar alteração nos arquivos
         run: |
-          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add README.md docs/README.md
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: atualiza contador de férias" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: atualiza contador de férias"
+            git push
+          fi
