@@ -47,9 +47,22 @@ Validações e atividades realizadas:
 
 ```
 
+## 4. O que fazer em caso de uma (Historia) sair da Sprint e retornar para o Backlog.
+
+Se uma historia que estava sendo atendida em uma Sprint voltou para o Backlog, você deverá "**Concluir**" a sua tarefa scrum, toda validação concluída deve ser documentada nas **Anotações de Trabalho** do ticket.
+
+> [!IMPORTANT]
+> Utilize o botão **Copiar** no canto superior direito do bloco abaixo para colar o registro padronizado diretamente no ticket.
+
+```text
+Validações e atividades realizadas:
+1 - Tarefa concluída sem nenhuma ação, pós será feito reajuste na historia e com isso a mesma foi colocada em backlog.
+
+```
+
 ---
 
-### 4. Encerramento do Ciclo
+### 5. Encerramento do Ciclo
 
 Após o registro da evidência de auditoria:
 * Atualizar o campo **[Estado]** da tarefa de GCM para **[Concluído]**.
