@@ -33,13 +33,28 @@ jobs:
           if hoje < inicio_ferias:
               dias = (inicio_ferias - hoje).days
               s = "dia" if dias == 1 else "dias"
-              texto = f'<span style="color: #38bdf8;">🏖️ <strong>Início das férias Fabiano Gonçalves 04/01/2027</strong> - Faltam <strong>{dias} {s}</strong></span>'
+              texto = (
+                  f'<div style="background-color: rgba(56, 189, 248, 0.12); border-left: 4px solid #38bdf8; '
+                  f'color: #e0f2fe; padding: 12px 16px; border-radius: 6px; margin-bottom: 16px; font-size: 15px;">'
+                  f'🏖️ <strong>Início das férias Fabiano Gonçalves 04/01/2027</strong> — Faltam <strong>{dias} {s}</strong>'
+                  f'</div>'
+              )
           elif inicio_ferias <= hoje < retorno_ferias:
               dias = (retorno_ferias - hoje).days
               s = "dia" if dias == 1 else "dias"
-              texto = f'<span style="color: #fbbf24;">🌴 <strong>Em férias! Retorno Fabiano Gonçalves 03/02/2027</strong> - Faltam <strong>{dias} {s}</strong></span>'
+              texto = (
+                  f'<div style="background-color: rgba(251, 191, 36, 0.12); border-left: 4px solid #fbbf24; '
+                  f'color: #fef3c7; padding: 12px 16px; border-radius: 6px; margin-bottom: 16px; font-size: 15px;">'
+                  f'🌴 <strong>Em férias! Retorno Fabiano Gonçalves 03/02/2027</strong> — Faltam <strong>{dias} {s}</strong>'
+                  f'</div>'
+              )
           else:
-              texto = '<span style="color: #4ade80;">✅ <strong>Fabiano Gonçalves em atividade</strong> (Férias encerradas em 03/02/2027)</span>'
+              texto = (
+                  f'<div style="background-color: rgba(74, 222, 128, 0.12); border-left: 4px solid #4ade80; '
+                  f'color: #dcfce7; padding: 12px 16px; border-radius: 6px; margin-bottom: 16px; font-size: 15px;">'
+                  f'✅ <strong>Fabiano Gonçalves em atividade</strong> (Férias encerradas em 03/02/2027)'
+                  f'</div>'
+              )
 
           arquivos = ["README.md", "docs/README.md"]
 
