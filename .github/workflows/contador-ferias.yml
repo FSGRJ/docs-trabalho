@@ -33,13 +33,13 @@ jobs:
           if hoje < inicio_ferias:
               dias = (inicio_ferias - hoje).days
               s = "dia" if dias == 1 else "dias"
-              texto = f"🏖️ **Início das férias Fabiano Gonçalves 04/01/2027** - Faltam **{dias} {s}**"
+              texto = f'<span style="color: #38bdf8;">🏖️ <strong>Início das férias Fabiano Gonçalves 04/01/2027</strong> - Faltam <strong>{dias} {s}</strong></span>'
           elif inicio_ferias <= hoje < retorno_ferias:
               dias = (retorno_ferias - hoje).days
               s = "dia" if dias == 1 else "dias"
-              texto = f"🌴 **Em férias! Retorno Fabiano Gonçalves 03/02/2027** - Faltam **{dias} {s}**"
+              texto = f'<span style="color: #fbbf24;">🌴 <strong>Em férias! Retorno Fabiano Gonçalves 03/02/2027</strong> - Faltam <strong>{dias} {s}</strong></span>'
           else:
-              texto = "✅ **Fabiano Gonçalves em atividade** (Férias encerradas em 03/02/2027)"
+              texto = '<span style="color: #4ade80;">✅ <strong>Fabiano Gonçalves em atividade</strong> (Férias encerradas em 03/02/2027)</span>'
 
           arquivos = ["README.md", "docs/README.md"]
 
