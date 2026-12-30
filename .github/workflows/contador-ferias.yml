@@ -17,13 +17,13 @@ jobs:
       - name: Baixar repositório
         uses: actions/checkout@v4
 
-      - name: Calcular dias e atualizar README.md
+      - name: Calcular dias e atualizar arquivos README
         run: |
           python3 - << 'EOF'
           from datetime import datetime, timezone, timedelta
           import re
+          import os
 
-          # Fuso horário de Brasília (UTC-3)
           tz_br = timezone(timedelta(hours=-3))
           hoje = datetime.now(tz_br).date()
 
@@ -41,23 +41,27 @@ jobs:
           else:
               texto = "✅ **Fabiano Gonçalves em atividade** (Férias encerradas em 03/02/2027)"
 
-          with open("README.md", "r", encoding="utf-8") as f:
-              conteudo = f.read()
+          arquivos = ["README.md", "docs/README.md"]
 
-          novo_conteudo = re.sub(
-              r"<!-- FERIAS-START -->.*?<!-- FERIAS-END -->",
-              f"<!-- FERIAS-START -->\n{texto}\n<!-- FERIAS-END -->",
-              conteudo,
-              flags=re.DOTALL
-          )
+          for caminho in arquivos:
+              if os.path.exists(caminho):
+                  with open(caminho, "r", encoding="utf-8") as f:
+                      conteudo = f.read()
 
-          with open("README.md", "w", encoding="utf-8") as f:
-              f.write(novo_conteudo)
+                  novo_conteudo = re.sub(
+                      r"<!-- FERIAS-START -->.*?<!-- FERIAS-END -->",
+                      f"<!-- FERIAS-START -->\n{texto}\n<!-- FERIAS-END -->",
+                      conteudo,
+                      flags=re.DOTALL
+                  )
+
+                  with open(caminho, "w", encoding="utf-8") as f:
+                      f.write(novo_conteudo)
           EOF
 
-      - name: Salvar alteração no README
+      - name: Salvar alteração nos arquivos
         run: |
           git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
-          git add README.md
+          git add README.md docs/README.md
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: atualiza contador de férias" && git push)
