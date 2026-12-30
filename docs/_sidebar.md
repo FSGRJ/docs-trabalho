@@ -7,6 +7,7 @@
 * **Padrões & Auditoria**
 * [📋 Padrão de Ficha Técnica](ficha-tecnica.md)
 * [🏷️ Gestão de Marcadores e Tags](marcadores.md)
+* [⌨️ Guia de Referência Git](comandos-git.md)
 
 * **Links Úteis**
 * [💻 Repositório no GitHub](https://github.com/FSGRJ/docs-trabalho)
