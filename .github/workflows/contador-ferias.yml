@@ -1,0 +1,63 @@
+name: Atualizar Contador de Férias
+
+on:
+  schedule:
+    # Roda todo dia às 03:00 UTC (00:00 no horário de Brasília)
+    - cron: '0 3 * * *'
+  # Permite rodar manualmente pela aba Actions para testar na hora
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Calcular dias e atualizar README.md
+        run: |
+          python3 - << 'EOF'
+          from datetime import datetime, timezone, timedelta
+          import re
+
+          # Fuso horário de Brasília (UTC-3)
+          tz_br = timezone(timedelta(hours=-3))
+          hoje = datetime.now(tz_br).date()
+
+          inicio_ferias = datetime(2027, 1, 4).date()
+          retorno_ferias = datetime(2027, 2, 3).date()
+
+          if hoje < inicio_ferias:
+              dias = (inicio_ferias - hoje).days
+              s = "dia" if dias == 1 else "dias"
+              texto = f"🏖️ **Início das férias Fabiano Gonçalves 04/01/2027** - Faltam **{dias} {s}**"
+          elif inicio_ferias <= hoje < retorno_ferias:
+              dias = (retorno_ferias - hoje).days
+              s = "dia" if dias == 1 else "dias"
+              texto = f"🌴 **Em férias! Retorno Fabiano Gonçalves 03/02/2027** - Faltam **{dias} {s}**"
+          else:
+              texto = "✅ **Fabiano Gonçalves em atividade** (Férias encerradas em 03/02/2027)"
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              conteudo = f.read()
+
+          novo_conteudo = re.sub(
+              r"<!-- FERIAS-START -->.*?<!-- FERIAS-END -->",
+              f"<!-- FERIAS-START -->\n{texto}\n<!-- FERIAS-END -->",
+              conteudo,
+              flags=re.DOTALL
+          )
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(novo_conteudo)
+          EOF
+
+      - name: Salvar alteração no README
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: atualiza contador de férias" && git push)
