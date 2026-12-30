@@ -1,3 +1,7 @@
+![Playbooks Técnicos | FSGRJ](assets/og-banner.png ':no-zoom')
+
+
+
 <!-- FERIAS-START -->
 <div style="background-color: rgba(56, 189, 248, 0.12); border-left: 4px solid #38bdf8; color: #e0f2fe; padding: 12px 16px; border-radius: 6px; margin-bottom: 16px; font-size: 15px;">🏖️ <strong>Início das férias Fabiano Gonçalves 04/01/2027</strong> — Faltam <strong>5 dias</strong></div>
 <!-- FERIAS-END -->
