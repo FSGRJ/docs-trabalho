@@ -1,3 +1,7 @@
+<!-- FERIAS-START -->
+🏖️ **Início das férias Fabiano Gonçalves:** 04/01/2027 — Calculando dias...
+<!-- FERIAS-END -->
+
 # 📚 Base de Conhecimento & Playbooks Técnicos
 
 Repositório dedicado à centralização de **playbooks operacionais, checklists de governança, engenharia de configuração e boas práticas de entrega contínua (CI/CD)**.
