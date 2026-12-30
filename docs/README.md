@@ -1,3 +1,7 @@
+<!-- FERIAS-START -->
+🏖️ **Início das férias Fabiano Gonçalves:** 04/01/2027 — Calculando dias...
+<!-- FERIAS-END -->
+
 # 📚 Base de Conhecimento & Playbooks Técnicos
 
 Bem-vindo à minha documentação técnica aberta. Este espaço reúne **padrões operacionais, checklists de governança e boas práticas** aplicados no dia a dia de Engenharia de Configuração, DevOps e Automação de Processos.
