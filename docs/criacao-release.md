@@ -1,5 +1,9 @@
 # Criação de Release e Plano de Implantação
 
+Minha planilha de controle das Release criada [Controle_de_Releases_Corporativo](https://caixa-my.sharepoint.com/:x:/r/personal/f662471_corp_caixa_gov_br/Documents/Controle_de_Releases_Corporativo-v2.xlsx?d=w2ba46d03fc6140d2b4c2775904ea959c&csf=1&web=1&e=zHWg91 "Controle_de_Releases_Corporativo")
+ 
+---
+
 > [!NOTE]
 > **Objetivo:** orientar o registro de uma release e a preparação do plano de implantação e de retorno (rollback). Os nomes de menus e campos podem variar conforme a configuração da instância.
 
